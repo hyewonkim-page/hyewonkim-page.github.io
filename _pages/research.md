@@ -28,7 +28,7 @@ author_profile: true
 
 <br>
 
-**The Lifecycle Effects of War on Poverty Programs** with Hilary Hoynes, Esra Kose, Henry Manley and Doug Miller.
+**The Lifecycle Effects of War on Poverty Programs** with Hilary Hoynes, Esra Kose, Doug Miller, and Giulia Olivero.
 >Received U.S. Census Bureau approval for restricted-use data access.
 <br>
 
