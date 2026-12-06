@@ -9,7 +9,7 @@ redirect_from:
 
 Hi, I am Hyewon Kim (pronounced: _Hae-one Kim_). I am an Associate Fellow in the Department of Public Finance and Social Policy at the [Korea Development Institute (KDI)](https://www.kdi.re.kr/eng/). 
 
-I received my Ph.D. in Economics from Cornell University.
+I received a Ph.D. in Economics from Cornell University.
 
 My research is in labor economics and applied econometrics. I develop methods to analyze policies and use data to understand how policies affect disadvantaged populations.
 
