@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am Hyewon Kim (pronounced: _Hae-one Kim_). I am an Associate Fellow in the Department of Public Finance and Social Policy at the [Korea Development Institute (KDI)](kdi.re.kr/eng/). 
+Hi, I am Hyewon Kim (pronounced: _Hae-one Kim_). I am an Associate Fellow in the Department of Public Finance and Social Policy at the [Korea Development Institute (KDI)](https://www.kdi.re.kr/eng/). 
 
 I received my Ph.D. in Economics from Cornell University.
 
